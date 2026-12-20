@@ -1,57 +1,57 @@
 [
   {
-    "id": "demo-1",
+    "id": "001",
     "type": "Lost",
     "name": "Blue student notebook",
     "category": "Documents",
     "location": "Main Library",
     "date": "2026-12-10",
     "description": "A blue notebook with a plain cover. Please confirm the details when contacting the reporter.",
-    "reporter": "Demo Student",
-    "contact": "demo@example.com"
+    "reporter": "collins omondi",
+    "contact": "0797XXXXX09"
   },
   {
-    "id": "demo-2",
+    "id": "002",
     "type": "Found",
     "name": "Set of keys",
     "category": "Keys",
-    "location": "Near the Main Lecture Theatre",
+    "location": "Near the Main the main gate",
     "date": "2026-12-11",
     "description": "A small set of keys was found. The owner should describe the keyring to confirm ownership.",
-    "reporter": "Demo Student",
-    "contact": "demo@example.com"
+    "reporter": "otieno washington",
+    "contact": "0794XXXXXX13"
   },
   {
-    "id": "demo-3",
+    "id": "003",
     "type": "Lost",
     "name": "Black headphones",
     "category": "Electronics",
     "location": "Student Centre",
     "date": "2026-12-12",
     "description": "Black over-ear headphones. Please contact the reporter with identifying details.",
-    "reporter": "Demo Student",
-    "contact": "demo@example.com"
+    "reporter": "joseph mwendwa",
+    "contact": "0718XXXX11"
   },
   {
-    "id": "demo-4",
+    "id": "004",
     "type": "Found",
     "name": "Grey sweater",
     "category": "Clothing",
     "location": "Sports grounds",
     "date": "2026-12-13",
     "description": "A grey sweater was found near the sports grounds.",
-    "reporter": "Demo Student",
-    "contact": "demo@example.com"
+    "reporter": "Brighton mawere ",
+    "contact": "0734XXXX23"
   },
   {
-    "id": "demo-5",
+    "id": "005",
     "type": "Lost",
     "name": "Small brown wallet",
     "category": "Accessories",
     "location": "Cafeteria",
     "date": "2026-12-14",
     "description": "A small brown wallet. The owner should verify its contents privately.",
-    "reporter": "Demo Student",
-    "contact": "demo@example.com"
+    "reporter": "DR. Richard omollo",
+    "contact": "omollorichard@gmail.com"
   }
 ]
