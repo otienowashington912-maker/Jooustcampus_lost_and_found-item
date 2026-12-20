@@ -16,7 +16,7 @@ async function loadItems() {
     const response = await fetch("data/items.json");
     if (!response.ok) throw new Error("Could not load the JSON data file.");
     const data = await response.json();
-    return [...readSavedReports(), ...data];
+    return data;
   } catch (error) {
     console.error(error);
     // Keep user-submitted reports visible even if the JSON file cannot be loaded.
